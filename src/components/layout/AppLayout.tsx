@@ -432,8 +432,8 @@ export const AppLayout: React.FC = () => {
                             n.severity === 'critical'
                               ? 'bg-red-600'
                               : n.severity === 'warning'
-                              ? 'bg-amber-500'
-                              : 'bg-sky-500'
+                                ? 'bg-amber-500'
+                                : 'bg-sky-500'
                           )}
                         />
                         <div className="min-w-0 flex-1">
@@ -508,10 +508,14 @@ export const AppLayout: React.FC = () => {
                             u.id === currentUser?.id && 'bg-teal-50 text-teal-800 font-semibold'
                           )}
                         >
-                          <span className="truncate">{u.name}</span>
+                          {/* <span className="truncate">{u.name}</span>
                           <span className="text-[10px] text-slate-500 ml-1 shrink-0">
                             {ROLE_LABELS[u.role].split(' ')[0]}
-                          </span>
+                          </span> */}
+                          <span className="truncate">{ROLE_LABELS[u.role]}</span>
+                          {/* <span className="text-[10px] text-slate-500 ml-1 shrink-0">
+                            {u.name}
+                          </span> */}
                         </button>
                       ))}
                   </div>

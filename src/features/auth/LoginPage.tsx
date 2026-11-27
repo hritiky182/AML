@@ -95,7 +95,8 @@ export const LoginPage: React.FC = () => {
                   onClick={() => login(user.id)}
                   className="w-full py-2 px-3 bg-navy-800 hover:bg-navy-900 text-white text-xs font-semibold rounded-md flex items-center justify-center gap-2 transition-colors"
                 >
-                  <span>Sign in as {user.name.split(' ')[0]}</span>
+                  {/* <span>Sign in as {user.name.split(' ')[0]}</span> */}
+                  <span>Sign in as {ROLE_LABELS[user.role]}</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </button>
               </div>
